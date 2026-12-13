@@ -7,4 +7,5 @@ Not financial advice.
 ## How to run
 * install required libraries.
 * retrieve required dataset from Kaggle as referred to in notebook and report.
+  * put the parquet files in folder names "archive" next to notebook.
 * open notebook and run all.
