@@ -1,0 +1,6 @@
+﻿Rensnings-steg,Rader data,Andel återstår
+Rådata: handelsdag 1 per månad + stress,694640,100.0
+DTE mellan 2 och 730,653874,94.1
+Kontrakt som är OTM,653874,94.1
+bid>0 & ask & IV finns (1%-300%),564491,81.3
+Slices med >= 10 kontrakt,564319,81.2

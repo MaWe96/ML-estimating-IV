@@ -1,0 +1,6 @@
+﻿,Hela testperiod,Stressperiod,Övrig testperiod,Stress vs. Övrig
+Linjär interpolation,0.6,0.76,0.29,2.59
+Kvadratisk anpassning,2.42,2.71,2.0,1.35
+Model_A: feats=k+T+spread. target=IV,17.38,22.53,6.58,3.43
+Model_B: feats=k+T+spread+IVatm+skew. target=IV-IVatm,4.29,5.13,2.92,1.76
+Model_C: feats=k+T+spread+IVatm+skew. target=IV,9.1,11.94,2.74,4.36
